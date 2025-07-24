@@ -1,9 +1,8 @@
 import { Cairo, Noto_Kufi_Arabic } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/Header";
-import BottomBar from "@/components/layout/BottomBar";
-import Footer from "@/components/layout/Footer";
-
+import Header from "@/components/layouts/Header";
+import Footer from "@/components/layouts/Footer";
+import BottomBar from "@/components/layouts/BottomBar";
 
 const cairo = Cairo({
 	subsets: ["arabic"],
