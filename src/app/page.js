@@ -9,7 +9,7 @@ export default function Home() {
 	return (
 		<>
 			<div className="max-w-7xl mx-auto">
-			<Hero />
+				<Hero />
 				<Section title={"رؤية المعهد"}>
 					<TextSection content={"أن يكون معهد تقنيات المستقبل الحديث صرحاً تعليمياً متميزاً على مستوى المناطق الريفية، في إعداد وتأهيل كوادر تقنية وطبية وإدارية تمتلك المهارات والمعارف اللازمة لمواكبة متطلبات سوق العمل . "} />
 				</Section>
