@@ -1,13 +1,9 @@
-import { Cairo, Noto_Kufi_Arabic } from "next/font/google";
+import { Noto_Kufi_Arabic } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layouts/Header";
 import Footer from "@/components/layouts/Footer";
 import BottomBar from "@/components/layouts/BottomBar";
 
-const cairo = Cairo({
-	subsets: ["arabic"],
-	display: "swap"
-}) 
 const kufi = Noto_Kufi_Arabic({
 	subsets: ["arabic"],
 	display: "swap"
@@ -25,6 +21,7 @@ export default function RootLayout({ children }) {
 				className={`${kufi.className} antialiased`}
 			>
 				<Header />
+				<div className="mt-14"></div>
 				{children}
 				<Footer />
 				<BottomBar />

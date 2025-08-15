@@ -1,13 +1,13 @@
 import SectionTitle from "@/components/ui/SectionTitle";
 import Container from "./Container";
 
-export default function Section(props) {
+export default function Section({ title, className, id, children }) {
     return (
-        <div className="bg-sky-50 nth-[even]:bg-gray-50 ">
+        <div id={id ?? ''} className="bg-sky-50 nth-[even]:bg-gray-50 ">
             <Container>
-                <div className={props.className ?? "py-6 flex flex-col items-center min-h-80"}>
-                    <SectionTitle title={props.title} />
-                    {props.children}
+                <div className={"py-6 flex flex-col items-center min-h-80 " + className}>
+                    <SectionTitle title={title} />
+                    {children}
                 </div>
             </Container>
         </div>

@@ -62,7 +62,7 @@ const majors = [
 
 export default function MajorsSection() {
     return (
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-2 w-full">
             {majors.map((section, key) => (
                 <div className="flex flex-col gap-2 py-2" key={key}>
                     <h2 className="font-bold text-xl text-center w-full mb-2 mt-4 text-gray-400">{section.title}</h2>
@@ -94,14 +94,15 @@ function MajorCard({ title, content, children }) {
 
 
 function getIcon(icon) {
+    const style = "text-xl h-12 w-12 p-2";
     switch (icon) {
-        case 'doctor-helper': return <RiNurseFill />
-        case 'testers': return <FaMicroscope />
-        case 'baby': return <GiBabyFace />
-        case 'accounting': return <MdAccountBalanceWallet />
-        case 'programming': return <FaLaptopCode />
-        case 'design': return <MdOutlineDesignServices />
-        case 'tie': return <FaUserTie />
+        case 'doctor-helper': return <RiNurseFill className={style} />
+        case 'testers': return <FaMicroscope className={style} />
+        case 'baby': return <GiBabyFace className={style} />
+        case 'accounting': return <MdAccountBalanceWallet className={style} />
+        case 'programming': return <FaLaptopCode className={style} />
+        case 'design': return <MdOutlineDesignServices className={style} />
+        case 'tie': return <FaUserTie className={style} />
         default: return <div className="h-36 w-52 bg-blue-400"></div>
     }
 }
