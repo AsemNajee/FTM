@@ -8,7 +8,7 @@ export default function Contact({id}) {
     return (
         <Section id={id} title={"ارقام التواصل"}>
             <div className="flex flex-wrap items-center justify-center">
-                <ContactItem platform={"تواصل"} number={"+967 777 723 758"} />
+                <ContactItem platform={"تواصل"} number={"+967 777 723 785"} />
                 <ContactItem platform={"تواصل"} number={"+967 711 188 297"} />
             </div>
         </Section>
