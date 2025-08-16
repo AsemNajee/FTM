@@ -5,7 +5,7 @@ import { FaUserTie } from "react-icons/fa";
 const data = {
     "teachers": [
         {
-            'name': 'د/ فهد سيف',
+            'name': 'د/ فهد عبدالجليل',
             'role': 'ماجستير طب اطفال'
         },
         {

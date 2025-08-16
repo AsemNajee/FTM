@@ -35,7 +35,6 @@ export default function Home() {
 					<GoalsSection />
 				</Section>
 
-				{/* Done the above */}
 				<Section id={"teachers"} title={"ابرز المعلمين"} >
 					<TeachersSection />
 				</Section>
